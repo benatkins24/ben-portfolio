@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import Homepage from "./Homepage";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { HashRouter as Router, Routes, Route } from "react-router-dom";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
 import Project1 from "./Project1";

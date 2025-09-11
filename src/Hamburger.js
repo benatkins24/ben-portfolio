@@ -22,6 +22,15 @@ export default function Hamburger() {
           <ul className={openBurgerLinks ? "nav-menu-active" : "nav-menu"}>
             <li className="nav-item">
               <Link
+                to="/"
+                className="nav-links bodyText"
+                onClick={toggleBurger}
+              >
+                Home
+              </Link>
+            </li>
+            <li className="nav-item">
+              <Link
                 to="/p1"
                 className="nav-links bodyText"
                 onClick={toggleBurger}
@@ -53,8 +62,7 @@ export default function Hamburger() {
                 className="nav-links bodyText"
                 onClick={toggleBurger}
               >
-                Beating
-              </Link>
+                Flowers              </Link>
             </li>
             <li className="nav-item">
               <Link
@@ -62,7 +70,7 @@ export default function Hamburger() {
                 className="nav-links bodyText"
                 onClick={toggleBurger}
               >
-                Twat
+                Restaurant
               </Link>
             </li>
           </ul>

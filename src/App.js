@@ -1,4 +1,4 @@
-import "./styles/App.css";
+import React, { useState, useEffect } from "react";
 import Homepage from "./Homepage";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Navbar from "./Navbar";

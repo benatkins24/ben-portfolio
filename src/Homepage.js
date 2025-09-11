@@ -35,8 +35,8 @@ function Homepage() {
           <li>A website for the company Tea Cosy</li>
           <li>A website about animals</li>
           <li>A website for Dasmoto</li>
-          <li>A website about beating people up</li>
-          <li>An app that tells you what a twat you are</li>
+          <li>A website about Flowers</li>
+          <li>An app that recommends Restaurants</li>
         </ol>
       </div>
     </div>
@@ -83,15 +83,14 @@ function Homepage() {
             <img className="selectBlockPic" src={Bensquare} />
             <div className="selectBlockButton">
               <Link to="/p4" className="nav-links">
-                Beating
-              </Link>
+                Flowers              </Link>
             </div>
           </div>
           <div className="selectBlockItem">
             <img className="selectBlockPic" src={Bensquare} />
             <div className="selectBlockButton">
               <Link to="/p5" className="nav-links">
-                Twat
+                Restaurants
               </Link>
             </div>
           </div>

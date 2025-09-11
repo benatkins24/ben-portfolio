@@ -67,3 +67,15 @@
   position: relative;
   z-index: 100%;
 }
+
+.myProjSumm {
+  margin-top: 3vw;
+  list-style-type: none;
+  
+   max-width:100%;
+  
+  @media (max-width: 1223px) {
+    margin-bottom:6vw;
+    }
+  }
+

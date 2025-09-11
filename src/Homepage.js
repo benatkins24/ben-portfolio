@@ -4,8 +4,18 @@ import Author2 from "./images/Author2.jpg";
 import Bensquare from "./images/Bensquare.JPG";
 import { Link } from "react-router-dom";
 import "./styles/App.css";
+import { useMediaQuery } from "react-responsive";
 
 function Homepage() {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
+  const isDesktopOrLaptop = useMediaQuery({ query: "(min-width: 1224px)" });
+  const isBigScreen = useMediaQuery({ query: "(min-width: 1824px)" });
+  const isTabletOrMobile = useMediaQuery({ query: "(max-width: 1224px)" });
+  const isPortrait = useMediaQuery({ query: "(orientation: portrait)" });
+
   const welcomeText = (
     <div className="welcomeText bodyText">
       <div className="welcomeTitle bodyTitle">Welcome</div>
@@ -19,6 +29,16 @@ function Homepage() {
         on the top right, or via the links below. I hope you enjoy them.
       </p>
       <p>Thanks again for visiting.</p>
+      <div className="myProjSumm">
+        <p>Projects include -</p>
+        <ol className="projectList">
+          <li>A website for the company Tea Cosy</li>
+          <li>A website about animals</li>
+          <li>A website for Dasmoto</li>
+          <li>A website about beating people up</li>
+          <li>An app that tells you what a twat you are</li>
+        </ol>
+      </div>
     </div>
   );
 
@@ -38,40 +58,40 @@ function Homepage() {
           <div className="selectBlockItem ">
             <img className="selectBlockPic" src={Bensquare} />
             <div className="selectBlockButton">
-              <Link to="/about" className="nav-links">
-                Project 1
+              <Link to="/p1" className="nav-links">
+                Tea cosy
               </Link>
             </div>
           </div>
           <div className="selectBlockItem">
             <img className="selectBlockPic" src={Bensquare} />
             <div className="selectBlockButton">
-              <Link to="/author" className="nav-links">
-                Project 2
+              <Link to="/p2" className="nav-links">
+                Animals
               </Link>
             </div>
           </div>
           <div className="selectBlockItem">
             <img className="selectBlockPic" src={Bensquare} />
             <div className="selectBlockButton">
-              <Link to="/traveller" className="nav-links">
-                Project 3
+              <Link to="/p3" className="nav-links">
+                Dasmoto
               </Link>
             </div>
           </div>
           <div className="selectBlockItem">
             <img className="selectBlockPic" src={Bensquare} />
             <div className="selectBlockButton">
-              <Link to="/developer" className="nav-links">
-                Project 4
+              <Link to="/p4" className="nav-links">
+                Beating
               </Link>
             </div>
           </div>
           <div className="selectBlockItem">
             <img className="selectBlockPic" src={Bensquare} />
             <div className="selectBlockButton">
-              <Link to="/hobbies" className="nav-links">
-                Project 5
+              <Link to="/p5" className="nav-links">
+                Twat
               </Link>
             </div>
           </div>

@@ -22,47 +22,47 @@ export default function Hamburger() {
           <ul className={openBurgerLinks ? "nav-menu-active" : "nav-menu"}>
             <li className="nav-item">
               <Link
-                to="/"
+                to="/p1"
                 className="nav-links bodyText"
                 onClick={toggleBurger}
               >
-                Project A
+                Tea cosy
               </Link>
             </li>
             <li className="nav-item">
               <Link
-                to="/about"
+                to="/p2"
                 className="nav-links bodyText"
                 onClick={toggleBurger}
               >
-                Project B
+                Animals
               </Link>
             </li>
             <li className="nav-item">
               <Link
-                to="/author"
+                to="/p3"
                 className="nav-links bodyText"
                 onClick={toggleBurger}
               >
-                Project C
+                Dasmoto
               </Link>
             </li>
             <li className="nav-item">
               <Link
-                to="/traveller"
+                to="/p4"
                 className="nav-links bodyText"
                 onClick={toggleBurger}
               >
-                Project D
+                Beating
               </Link>
             </li>
             <li className="nav-item">
               <Link
-                to="/developer"
+                to="/p5"
                 className="nav-links bodyText"
                 onClick={toggleBurger}
               >
-                Project G
+                Twat
               </Link>
             </li>
           </ul>

@@ -10,7 +10,7 @@ function Footer() {
     <>
       <nav className="footer">
         <div className="footerLeft">
-          <div className="footerTitle">Benjamin Atkins' Portfolio</div>
+          <div className="footerTitle">Contact: erkon9@hotmail.com</div>
         </div>
         <div className="footerCentre"></div>
                

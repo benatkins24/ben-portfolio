@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/ben-portfolio/static/css/main.c468d15d.css",
+    "main.js": "/ben-portfolio/static/js/main.416d90c2.js",
+    "static/js/453.1805e3c9.chunk.js": "/ben-portfolio/static/js/453.1805e3c9.chunk.js",
+    "static/media/Logo.png": "/ben-portfolio/static/media/Logo.8777ee489a010ebec58e.png",
+    "static/media/Author2.jpg": "/ben-portfolio/static/media/Author2.1f029e8ce97e5f77fce4.jpg",
+    "static/media/Bensquare.JPG": "/ben-portfolio/static/media/Bensquare.d6b9600ea02c5e25f40f.JPG",
+    "index.html": "/ben-portfolio/index.html",
+    "main.c468d15d.css.map": "/ben-portfolio/static/css/main.c468d15d.css.map",
+    "main.416d90c2.js.map": "/ben-portfolio/static/js/main.416d90c2.js.map",
+    "453.1805e3c9.chunk.js.map": "/ben-portfolio/static/js/453.1805e3c9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c468d15d.css",
+    "static/js/main.416d90c2.js"
+  ]
+}
